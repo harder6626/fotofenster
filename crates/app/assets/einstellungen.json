@@ -1,0 +1,1473 @@
+[
+ {
+  "title": "Bilder",
+  "fields": [
+   {
+    "path": "image.thumbnail.format",
+    "kind": "string",
+    "title": "Format",
+    "text": "WebP erzeugt kleinere Dateien als JPEG, die Kodierung dauert jedoch länger. JPEG XL ist die beste Option für eine hochwertige Komprimierung, wird jedoch nicht von allen Browsern und Apps unterstützt.",
+    "options": [
+     [
+      "jpeg",
+      "JPEG"
+     ],
+     [
+      "jxl",
+      "JPEG XL"
+     ],
+     [
+      "webp",
+      "WebP"
+     ]
+    ]
+   },
+   {
+    "path": "image.thumbnail.quality",
+    "kind": "integer",
+    "title": "Qualität",
+    "text": "Qualität der Miniaturansicht von 1-100. Höher ist besser, erzeugt aber größere Dateien und kann die Reaktionsfähigkeit der App beeinträchtigen.",
+    "min": 1,
+    "max": 100
+   },
+   {
+    "path": "image.thumbnail.size",
+    "kind": "integer",
+    "title": "Auflösung",
+    "text": "Höhere Auflösungen können mehr Details erhalten, benötigen aber mehr Zeit für die Kodierung, haben größere Dateigrößen und können die Reaktionsfähigkeit von Anwendungen beeinträchtigen.",
+    "min": 1
+   },
+   {
+    "path": "image.thumbnail.progressive",
+    "kind": "boolean",
+    "title": "Fortschrittlich",
+    "text": "JPEG-Bilder werden schrittweise kodiert, um ein stufenweises Laden zu ermöglichen. Dies hat keine Auswirkungen auf andere Dateiformate."
+   },
+   {
+    "path": "image.thumbnail.effort",
+    "kind": "string",
+    "title": "Aufwand",
+    "text": "Höherer Aufwand führt zu kleineren Dateien bei gleicher Qualität, die Kodierung dauert jedoch länger. Auf JPEG hat dies keine Auswirkungen.",
+    "options": [
+     [
+      "low",
+      "low"
+     ],
+     [
+      "medium",
+      "medium"
+     ],
+     [
+      "high",
+      "high"
+     ],
+     [
+      "max",
+      "max"
+     ]
+    ]
+   },
+   {
+    "path": "image.preview.format",
+    "kind": "string",
+    "title": "Format",
+    "text": "WebP erzeugt kleinere Dateien als JPEG, die Kodierung dauert jedoch länger. JPEG XL ist die beste Option für eine hochwertige Komprimierung, wird jedoch nicht von allen Browsern und Apps unterstützt.",
+    "options": [
+     [
+      "jpeg",
+      "JPEG"
+     ],
+     [
+      "jxl",
+      "JPEG XL"
+     ],
+     [
+      "webp",
+      "WebP"
+     ]
+    ]
+   },
+   {
+    "path": "image.preview.quality",
+    "kind": "integer",
+    "title": "Qualität",
+    "text": "Vorschauqualität von 1-100. Ein höherer Wert ist besser, erzeugt dadurch aber größere Dateien und kann die Reaktionsfähigkeit der App beeinträchtigen. Die Einstellung eines niedrigen Wertes kann dafür aber die Qualität des maschinellen Lernens beeinträchtigen.",
+    "min": 1,
+    "max": 100
+   },
+   {
+    "path": "image.preview.size",
+    "kind": "integer",
+    "title": "Auflösung",
+    "text": "Höhere Auflösungen können mehr Details erhalten, benötigen aber mehr Zeit für die Kodierung, haben größere Dateigrößen und können die Reaktionsfähigkeit von Anwendungen beeinträchtigen.",
+    "min": 1
+   },
+   {
+    "path": "image.preview.progressive",
+    "kind": "boolean",
+    "title": "Fortschrittlich",
+    "text": "JPEG-Bilder werden schrittweise kodiert, um ein stufenweises Laden zu ermöglichen. Dies hat keine Auswirkungen auf andere Dateiformate."
+   },
+   {
+    "path": "image.preview.effort",
+    "kind": "string",
+    "title": "Aufwand",
+    "text": "Höherer Aufwand führt zu kleineren Dateien bei gleicher Qualität, die Kodierung dauert jedoch länger. Auf JPEG hat dies keine Auswirkungen.",
+    "options": [
+     [
+      "low",
+      "low"
+     ],
+     [
+      "medium",
+      "medium"
+     ],
+     [
+      "high",
+      "high"
+     ],
+     [
+      "max",
+      "max"
+     ]
+    ]
+   },
+   {
+    "path": "image.fullsize.enabled",
+    "kind": "boolean",
+    "title": "Hochauflösende Vorschaubilder aktivieren",
+    "text": "Generiere Hochauflösende Vorschaubilder in Originalauflösung für nicht web-kompatibel Formate. Wenn \"Eingebettete Vorschau bevorzugen\" aktiviert ist, werden eingebettete Vorschaubilder direkt verwendet. Hat keinen Einfluss auf web-kompatible Formate wie JPEG."
+   },
+   {
+    "path": "image.fullsize.format",
+    "kind": "string",
+    "title": "Format",
+    "text": "WebP erzeugt kleinere Dateien als JPEG, die Kodierung dauert jedoch länger. JPEG XL ist die beste Option für eine hochwertige Komprimierung, wird jedoch nicht von allen Browsern und Apps unterstützt.",
+    "options": [
+     [
+      "jpeg",
+      "JPEG"
+     ],
+     [
+      "jxl",
+      "JPEG XL"
+     ],
+     [
+      "webp",
+      "WebP"
+     ]
+    ]
+   },
+   {
+    "path": "image.fullsize.quality",
+    "kind": "integer",
+    "title": "Qualität",
+    "text": "Qualität der Hochauflösenden Vorschaubilder von 1-100. Höher ist besser, erzeugt aber größere Dateien.",
+    "min": 1,
+    "max": 100
+   },
+   {
+    "path": "image.fullsize.progressive",
+    "kind": "boolean",
+    "title": "Fortschrittlich",
+    "text": "JPEG-Bilder werden schrittweise kodiert, um ein stufenweises Laden zu ermöglichen. Dies hat keine Auswirkungen auf andere Dateiformate."
+   },
+   {
+    "path": "image.fullsize.effort",
+    "kind": "string",
+    "title": "Aufwand",
+    "text": "Höherer Aufwand führt zu kleineren Dateien bei gleicher Qualität, die Kodierung dauert jedoch länger. Auf JPEG hat dies keine Auswirkungen.",
+    "options": [
+     [
+      "low",
+      "low"
+     ],
+     [
+      "medium",
+      "medium"
+     ],
+     [
+      "high",
+      "high"
+     ],
+     [
+      "max",
+      "max"
+     ]
+    ]
+   },
+   {
+    "path": "image.colorspace",
+    "kind": "string",
+    "title": "Breites Spektrum bevorzugen",
+    "text": "Verwendung von Display P3 (DCI-P3) für Miniaturansichten. Dadurch bleibt die Lebendigkeit von Bildern mit breiten Farbräumen besser erhalten, aber die Bilder können auf älteren Geräten mit einer älteren Browserversion etwas anders aussehen. sRGB-Bilder werden im sRGB-Format belassen, um Farbverschiebungen zu vermeiden.",
+    "options": [
+     [
+      "srgb",
+      "srgb"
+     ],
+     [
+      "p3",
+      "p3"
+     ]
+    ]
+   },
+   {
+    "path": "image.extractEmbedded",
+    "kind": "boolean",
+    "title": "Eingebettete Vorschau bevorzugen",
+    "text": "Verwende eingebettete Vorschaubilder in RAW-Fotos als Grundlage für die Bildverarbeitung, sofern diese zur Verfügung stehen. Dies kann bei einigen Bildern genauere Farben erzeugen, allerdings ist die Qualität der Vorschau kameraabhängig und das Bild kann mehr Kompressionsartefakte aufweisen."
+   }
+  ]
+ },
+ {
+  "title": "Videos umwandeln",
+  "fields": [
+   {
+    "path": "ffmpeg.crf",
+    "kind": "integer",
+    "title": "Faktor der konstanten Rate (-crf)",
+    "text": "Videoqualitätsstufe. Typische Werte sind 23 für H.264, 28 für HEVC, 31 für VP9 und 35 für AV1. Ein niedrigerer Wert ist besser, erzeugt aber größere Dateien.",
+    "min": 0,
+    "max": 51
+   },
+   {
+    "path": "ffmpeg.threads",
+    "kind": "integer",
+    "title": "Threads",
+    "text": "Höhere Werte führen zu einer schnelleren Kodierung, lassen dem Server jedoch weniger Spielraum für die Verarbeitung anderer Aufgaben im aktiven Zustand. Dieser Wert sollte nicht höher sein als die Anzahl der CPU-Kerne. Maximiert die Auslastung, wenn der Wert auf 0 gesetzt wird.",
+    "min": 0
+   },
+   {
+    "path": "ffmpeg.preset",
+    "kind": "string",
+    "title": "Voreinstellung (-preset)",
+    "text": "Komprimierungsgeschwindigkeit. Eine langsamere Voreinstellungen erzeugt kleinere Dateien und erhöht die Qualität, wenn man eine gewisse Bitrate anstrebt. VP9 ignoriert Geschwindigkeiten über „Schneller“."
+   },
+   {
+    "path": "ffmpeg.targetVideoCodec",
+    "kind": "string",
+    "title": "Video-Codec",
+    "text": "VP9 hat eine hohe Effizienz und Webkompatibilität, braucht aber länger für die Transkodierung. HEVC bietet eine ähnliche Leistung, ist aber weniger web-kompatibel. H.264 ist weitgehend kompatibel und lässt sich schnell transkodieren, erzeugt aber viel größere Dateien. AV1 ist der effizienteste Codec, wird aber von älteren Geräten nicht unterstützt.",
+    "options": [
+     [
+      "h264",
+      "h264"
+     ],
+     [
+      "hevc",
+      "hevc"
+     ],
+     [
+      "vp9",
+      "vp9"
+     ],
+     [
+      "av1",
+      "av1"
+     ]
+    ]
+   },
+   {
+    "path": "ffmpeg.acceptedVideoCodecs",
+    "kind": "array",
+    "title": "Akzeptierte Video-Codecs",
+    "text": "Auswahl der Videocodecs, die nicht transkodiert werden müssen. Wird nur für bestimmte Transkodierungsrichtlinien verwendet.",
+    "options": [
+     [
+      "h264",
+      "H.264"
+     ],
+     [
+      "hevc",
+      "HEVC"
+     ],
+     [
+      "vp9",
+      "VP9"
+     ],
+     [
+      "av1",
+      "AV1"
+     ]
+    ]
+   },
+   {
+    "path": "ffmpeg.targetAudioCodec",
+    "kind": "string",
+    "title": "Audio-Codec",
+    "text": "Opus ist die hochwertigste Option, hat aber eine geringere Kompatibilität mit alten Geräten oder alter Software.",
+    "options": [
+     [
+      "mp3",
+      "mp3"
+     ],
+     [
+      "aac",
+      "aac"
+     ],
+     [
+      "opus",
+      "opus"
+     ],
+     [
+      "pcm_s16le",
+      "pcm_s16le"
+     ]
+    ]
+   },
+   {
+    "path": "ffmpeg.acceptedAudioCodecs",
+    "kind": "array",
+    "title": "Zugelassene Audio-Codecs",
+    "text": "Auswahl der Audiocodecs, die nicht transkodiert werden müssen. Wird nur für bestimmte Transkodierungsrichtlinien verwendet.",
+    "options": [
+     [
+      "mp3",
+      "MP3"
+     ],
+     [
+      "aac",
+      "AAC"
+     ],
+     [
+      "opus",
+      "Opus"
+     ],
+     [
+      "pcm_s16le",
+      "pcm_s16le"
+     ]
+    ]
+   },
+   {
+    "path": "ffmpeg.acceptedContainers",
+    "kind": "array",
+    "title": "Akzeptierte Container",
+    "text": "Wähle, welche Container nicht zu MP4 geremuxt werden sollen. Wird nur für bestimmte Transkodierungsregeln verwendet.",
+    "options": [
+     [
+      "mov",
+      "MOV"
+     ],
+     [
+      "mp4",
+      "mp4"
+     ],
+     [
+      "ogg",
+      "Ogg"
+     ],
+     [
+      "webm",
+      "WebM"
+     ]
+    ]
+   },
+   {
+    "path": "ffmpeg.targetResolution",
+    "kind": "string",
+    "title": "Ziel-Auflösung",
+    "text": "Höhere Auflösungen können mehr Details erhalten, benötigen aber mehr Zeit für die Codierung, haben größere Dateigrößen und können die Reaktionszeit der Anwendung beeinträchtigen."
+   },
+   {
+    "path": "ffmpeg.maxBitrate",
+    "kind": "string",
+    "title": "Maximale Bitrate",
+    "text": "Das Festlegen einer maximalen Bitrate kann die Dateigrößen vorhersagbarer machen, ohne dass die Qualität darunter leidet. Bei 720p sind typische Werte 2600 kbit/s für VP9 oder HEVC oder 4500 kbit/s für H.264. Deaktiviert, wenn der Wert auf 0 gesetzt ist. Wenn keine Einheit angegeben wird, wird von k (für kbit/s) ausgegangen; also sind 5000, 5000k und 5M (für Mbit/s) identisch."
+   },
+   {
+    "path": "ffmpeg.bframes",
+    "kind": "integer",
+    "title": "Maximale B-Frames",
+    "text": "Höhere Werte verbessern die Komprimierungseffizienz, verlangsamen aber die Kodierung. Ist möglicherweise nicht mit der Hardware-Beschleunigung älterer Geräte kompatibel. 0 deaktiviert die B-Frames, während -1 diesen Wert automatisch setzt.",
+    "min": -1,
+    "max": 16
+   },
+   {
+    "path": "ffmpeg.refs",
+    "kind": "integer",
+    "title": "Referenz-Frames",
+    "text": "Die Anzahl der Bilder, auf die bei der Komprimierung eines bestimmten Bildes Bezug genommen wird. Höhere Werte verbessern die Komprimierungseffizienz, verlangsamen aber die Kodierung. 0 setzt diesen Wert automatisch.",
+    "min": 0,
+    "max": 6
+   },
+   {
+    "path": "ffmpeg.gopSize",
+    "kind": "integer",
+    "title": "Maximales Keyframe-Intervall",
+    "text": "Legt den maximalen Frame-Abstand zwischen Keyframes fest. Niedrigere Werte verschlechtern die Komprimierungseffizienz, verbessern aber die Suchzeiten und können die Qualität in Szenen mit schnellen Bewegungen verbessern. Bei 0 wird dieser Wert automatisch eingestellt.",
+    "min": 0
+   },
+   {
+    "path": "ffmpeg.temporalAQ",
+    "kind": "boolean",
+    "title": "Temporäre AQ",
+    "text": "Gilt nur für NVENC. Zeitlich adaptive Quantisierung verbessert die Qualität von Szenen mit hohem Detailreichtum und geringen Bewegungen. Dies ist möglicherweise nicht mit älteren Geräten kompatibel."
+   },
+   {
+    "path": "ffmpeg.cqMode",
+    "kind": "string",
+    "title": "Modus für konstante Qualität",
+    "text": "ICQ ist besser als CQP, aber einige Hardware-Beschleunigungsgeräte unterstützen diesen Modus nicht. Wenn diese Option gesetzt wird, wird der angegebene Modus bevorzugt, sobald qualitätsbasierte Kodierung verwendet wird. Wird von NVENC ignoriert, da es ICQ nicht unterstützt.",
+    "options": [
+     [
+      "auto",
+      "Auto"
+     ],
+     [
+      "cqp",
+      "CQP"
+     ],
+     [
+      "icq",
+      "ICQ"
+     ]
+    ]
+   },
+   {
+    "path": "ffmpeg.twoPass",
+    "kind": "boolean",
+    "title": "Two-Pass Codierung",
+    "text": "Führt eine Transkodierung in zwei Durchgängen durch, um besser kodierte Videos zu erzeugen. Wenn die maximale Bitrate aktiviert ist (erforderlich für die Verwendung mit H.264 und HEVC), verwendet dieser Modus einen Bitratenbereich, der auf der maximalen Bitrate basiert, und ignoriert CRF. Für VP9 kann CRF verwendet werden, wenn die maximale Bitrate deaktiviert ist."
+   },
+   {
+    "path": "ffmpeg.preferredHwDevice",
+    "kind": "string",
+    "title": "Bevorzugtes Hardwaregerät",
+    "text": "Gilt nur für VAAPI und QSV. Legt den für die Hardware-Transkodierung verwendeten dri-Node fest."
+   },
+   {
+    "path": "ffmpeg.transcode",
+    "kind": "string",
+    "title": "Transcodierungsrichtlinie",
+    "text": "Richtlinie, wann ein Video transkodiert werden soll. HDR-Videos und Videos ohne das Format YUV 4:2:0 werden immer transkodiert (außer wenn die Transkodierung deaktiviert ist).",
+    "options": [
+     [
+      "all",
+      "Alle Videos"
+     ],
+     [
+      "optimal",
+      "Videos mit einer höheren Auflösung als der Zielauflösung oder in einem nicht akzeptierten Format"
+     ],
+     [
+      "bitrate",
+      "Videos, welche die maximale Bitrate überschreiten oder in einem nicht akzeptierten Format vorliegen"
+     ],
+     [
+      "required",
+      "Nur Videos in einem nicht akzeptierten Format"
+     ],
+     [
+      "disabled",
+      "Videos nicht transkodieren, dies kann die Wiedergabe auf manchen Geräten beeinträchtigen"
+     ]
+    ]
+   },
+   {
+    "path": "ffmpeg.accel",
+    "kind": "string",
+    "title": "Beschleunigungs-API",
+    "text": "Die Schnittstelle welche mit dem Gerät interagiert, um die Transkodierung zu beschleunigen. Bei dieser Einstellung handelt es sich um die \"bestmögliche Lösung\": Bei einem Fehler wird auf die Software-Transkodierung zurückgegriffen. Abhängig von der verwendeten Hardware kann VP9 funktionieren oder auch nicht.",
+    "options": [
+     [
+      "nvenc",
+      "NVENC (NVIDIA-GPU erforderlich)"
+     ],
+     [
+      "qsv",
+      "Quick Sync (erfordert eine Intel CPU der 7. Generation oder höher)"
+     ],
+     [
+      "vaapi",
+      "VAAPI"
+     ],
+     [
+      "rkmpp",
+      "RKMPP (nur bei Rockchip SOCs)"
+     ],
+     [
+      "disabled",
+      "Deaktiviert"
+     ]
+    ]
+   },
+   {
+    "path": "ffmpeg.accelDecode",
+    "kind": "boolean",
+    "title": "Hardware-Dekodierung",
+    "text": "Ermöglicht eine Ende-zu-Ende-Beschleunigung, anstatt nur die Codierung zu beschleunigen. Dies funktioniert möglicherweise nicht bei allen Videos."
+   },
+   {
+    "path": "ffmpeg.tonemap",
+    "kind": "string",
+    "title": "Farbton-Mapping",
+    "text": "Versucht, das Aussehen von HDR-Videos bei der Konvertierung in SDR beizubehalten. Jeder Algorithmus geht unterschiedliche Kompromisse bei Farbe, Details und Helligkeit ein. Hable bewahrt Details, Mobius bewahrt die Farbe und Reinhard bewahrt die Helligkeit.",
+    "options": [
+     [
+      "hable",
+      "Hable"
+     ],
+     [
+      "mobius",
+      "Mobius"
+     ],
+     [
+      "reinhard",
+      "Reinhard"
+     ],
+     [
+      "disabled",
+      "Deaktiviert"
+     ]
+    ]
+   },
+   {
+    "path": "ffmpeg.realtime.enabled",
+    "kind": "boolean",
+    "title": "Echtzeit-Transkodierung aktivieren",
+    "text": "Wenn diese Option deaktiviert ist, lehnt der Server den Start neuer Echtzeit-Transkodierungssitzungen ab."
+   },
+   {
+    "path": "ffmpeg.realtime.videoCodecs",
+    "kind": "array",
+    "title": "Video-Codecs",
+    "text": "Die für die Echtzeit-Transkodierung angebotenen Videocodecs. Clients wählen bei der Wiedergabe die beste von ihnen unterstützte Option aus. AV1 ist effizienter als HEVC und HEVC ist effizienter als H.264. Wählen Sie bei Verwendung von Hardwarebeschleunigung nur die Codecs aus, die der Beschleuniger kodieren kann. Beachten Sie bei der Software-Transkodierung, dass H.264 schneller ist als AV1 und AV1 schneller als HEVC.",
+    "options": [
+     [
+      "h264",
+      "H.264"
+     ],
+     [
+      "hevc",
+      "HEVC"
+     ],
+     [
+      "vp9",
+      "vp9"
+     ],
+     [
+      "av1",
+      "AV1"
+     ]
+    ]
+   },
+   {
+    "path": "ffmpeg.realtime.resolutions",
+    "kind": "array",
+    "title": "Auflösungen",
+    "text": "Die für das Echtzeit-Transcoding angebotenen Auflösungen. Höhere Auflösungen können zu Wiedergabeproblemen führen, wenn der Server sie nicht schnell genug transcodieren kann.",
+    "options": [
+     [
+      480,
+      "480p"
+     ],
+     [
+      720,
+      "720p"
+     ],
+     [
+      1080,
+      "1080p"
+     ],
+     [
+      1440,
+      "1440p"
+     ],
+     [
+      2160,
+      "2160p"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Maschinelles Lernen",
+  "fields": [
+   {
+    "path": "machineLearning.enabled",
+    "kind": "boolean",
+    "title": "Maschinelles Lernen aktivieren",
+    "text": "Wenn diese Option deaktiviert ist, werden alle ML-Funktionen unabhängig von den unten aufgeführten Einstellungen deaktiviert."
+   },
+   {
+    "path": "machineLearning.urls",
+    "kind": "array",
+    "title": "Adressen des Dienstes für maschinelles Lernen",
+    "text": "Eine Adresse pro Zeile"
+   },
+   {
+    "path": "machineLearning.availabilityChecks.enabled",
+    "kind": "boolean",
+    "title": "Verfügbarkeitschecks einschalten"
+   },
+   {
+    "path": "machineLearning.availabilityChecks.timeout",
+    "kind": "integer",
+    "title": "Anfragenzeitüberschreitung",
+    "text": "Zeitüberschreitung in Millisekunden für Verfügbarkeitschecks"
+   },
+   {
+    "path": "machineLearning.availabilityChecks.interval",
+    "kind": "integer",
+    "title": "Überprüfungsinterval",
+    "text": "Interval in Millisekunden zwischen Verfügbarkeitschecks"
+   },
+   {
+    "path": "machineLearning.clip.enabled",
+    "kind": "boolean",
+    "title": "Intelligente Suche aktivieren",
+    "text": "Ist diese Option deaktiviert, werden die Bilder nicht für die intelligente Suche verwendet."
+   },
+   {
+    "path": "machineLearning.clip.modelName",
+    "kind": "string",
+    "title": "CLIP-Modell"
+   },
+   {
+    "path": "machineLearning.duplicateDetection.enabled",
+    "kind": "boolean",
+    "title": "Duplikaterkennung aktivieren",
+    "text": "Falls diese Option deaktiviert ist, werden exakt identische Dateien dennoch de-dupliziert."
+   },
+   {
+    "path": "machineLearning.duplicateDetection.maxDistance",
+    "kind": "number",
+    "title": "Maximaler Erfassungsabstand",
+    "text": "Maximaler Unterschied zwischen zwei Bildern, um sie als Duplikate zu betrachten, im Bereich von 0,001-0,1. Bei höheren Werten werden mehr Duplikate erkannt, aber es kann zu falsch-positiven Ergebnissen kommen.",
+    "min": 0.001,
+    "max": 0.1
+   },
+   {
+    "path": "machineLearning.facialRecognition.enabled",
+    "kind": "boolean",
+    "title": "Gesichtserkennung aktivieren",
+    "text": "Wenn diese Option deaktiviert ist, werden die Bilder nicht für die Gesichtserkennung kodiert und der Abschnitt „Personen“ auf der Seite „Erkunden“ wird nicht dargestellt."
+   },
+   {
+    "path": "machineLearning.facialRecognition.modelName",
+    "kind": "string",
+    "title": "Gesichtserkennungs-Modell",
+    "text": "Die Modelle sind in absteigender Reihenfolge ihrer Größe aufgeführt. Größere Modelle sind langsamer und verbrauchen mehr Speicher, liefern aber bessere Ergebnisse. Bitte beachte dabei, dass du die Gesichtserfassungsaufgabe für alle Bilder neu starten musst, wenn du ein Modell änderst."
+   },
+   {
+    "path": "machineLearning.facialRecognition.minScore",
+    "kind": "number",
+    "title": "Mindest-Erfassungswert",
+    "text": "Minimale Konfidenzrate für die Erfassung eines Gesichts von 0-1. Bei niedrigeren Werten werden mehr Gesichter erfasst, aber es kann zu falsch-positiven Ergebnissen kommen.",
+    "min": 0.1,
+    "max": 1
+   },
+   {
+    "path": "machineLearning.facialRecognition.maxDistance",
+    "kind": "number",
+    "title": "Maximaler Erkennungsabstand",
+    "text": "Maximaler Abstand zwischen zwei Gesichtern, die als dieselbe Person angesehen werden, von 0-2. Ein niedrigerer Wert kann verhindern, dass zwei Personen als dieselbe Person eingestuft werden, während ein höherer Wert verhindern kann, dass ein und dieselbe Person als zwei verschiedene Personen eingestuft wird. Bitte beachte dabei, dass es einfacher ist, zwei Personen zu verschmelzen, als eine Person in zwei zu teilen, also wähle nach Möglichkeit einen niedrigeren Schwellenwert.",
+    "min": 0.1,
+    "max": 2
+   },
+   {
+    "path": "machineLearning.facialRecognition.minFaces",
+    "kind": "integer",
+    "title": "Mindestens erkannte Gesichter",
+    "text": "Die Mindestanzahl von erkannten Gesichtern, damit eine Person erstellt werden kann. Eine Erhöhung dieses Wertes macht die Gesichtserkennung präziser, erhöht aber die Wahrscheinlichkeit, dass ein Gesicht nicht zu einer Person zugeordnet wird.",
+    "min": 1
+   },
+   {
+    "path": "machineLearning.ocr.enabled",
+    "kind": "boolean",
+    "title": "OCR aktivieren",
+    "text": "Wenn deaktiviert, werden die Bilder nicht von der Texterkennung bearbeitet."
+   },
+   {
+    "path": "machineLearning.ocr.modelName",
+    "kind": "string",
+    "title": "OCR Modell",
+    "text": "Server Modelle sind genauer als mobile Modelle, brauchen aber länger zur Verarbeitung und brauchen mehr Speicher."
+   },
+   {
+    "path": "machineLearning.ocr.maxResolution",
+    "kind": "integer",
+    "title": "Maximale Auflösung",
+    "text": "Vorschauen über dieser Auflösung werden unter Beibehaltung des Seitenverhältnisses verkleinert. Höhere Werte sind genauer, benötigen jedoch mehr Zeit für die Verarbeitung und verbrauchen mehr Speicher.",
+    "min": 1
+   },
+   {
+    "path": "machineLearning.ocr.minDetectionScore",
+    "kind": "number",
+    "title": "Mindest-Erfassungswert",
+    "text": "Minimale Konfidenzrate für die Texterkennung von 0–1. Niedrigere Werte führen dazu, dass mehr Text erkannt wird, können jedoch zu falsch-positiven Ergebnissen führen.",
+    "min": 0.1,
+    "max": 1
+   },
+   {
+    "path": "machineLearning.ocr.minRecognitionScore",
+    "kind": "number",
+    "title": "Mindest-Erkennungswert",
+    "text": "Minimale Konfidenzrate für die Erkennung von erkanntem Text von 0–1. Niedrigere Werte führen dazu, dass mehr Text erkannt wird, können jedoch zu falsch-positiven Ergebnissen führen.",
+    "min": 0.1,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "title": "Karte",
+  "fields": [
+   {
+    "path": "map.enabled",
+    "kind": "boolean",
+    "title": "Kartenfunktionen aktivieren",
+    "text": "Die Kartenfunktion verwendet einen externen Tile-Service (tiles.immich.cloud)"
+   },
+   {
+    "path": "map.lightStyle",
+    "kind": "string",
+    "title": "Heller Stil",
+    "text": "URL zu einem style.json Karten-Theme"
+   },
+   {
+    "path": "map.darkStyle",
+    "kind": "string",
+    "title": "Dunkler Stil",
+    "text": "URL zu einem style.json Karten-Theme"
+   }
+  ]
+ },
+ {
+  "title": "Ortsnamen",
+  "fields": [
+   {
+    "path": "reverseGeocoding.enabled",
+    "kind": "boolean",
+    "title": "Umgekehrte Geokodierung aktivieren"
+   }
+  ]
+ },
+ {
+  "title": "Metadaten",
+  "fields": [
+   {
+    "path": "metadata.faces.import",
+    "kind": "boolean",
+    "title": "Import von Gesichtern aktivieren",
+    "text": "Gesichter aus EXIF-Daten des Bildes und Sidecar-Dateien importieren"
+   }
+  ]
+ },
+ {
+  "title": "Externe Bibliotheken",
+  "fields": [
+   {
+    "path": "library.scan.enabled",
+    "kind": "boolean",
+    "title": "Regelmäßiges Scannen der Bibliothek aktivieren"
+   },
+   {
+    "path": "library.scan.cronExpression",
+    "kind": "string",
+    "title": "Vorlagen für Cron-Zeitangabe"
+   },
+   {
+    "path": "library.watch.enabled",
+    "kind": "boolean",
+    "title": "Überwache externe Bibliotheken auf Dateiänderungen"
+   }
+  ]
+ },
+ {
+  "title": "Speichervorlage",
+  "fields": [
+   {
+    "path": "storageTemplate.enabled",
+    "kind": "boolean",
+    "title": "Speichervorlage verwenden"
+   },
+   {
+    "path": "storageTemplate.hashVerificationEnabled",
+    "kind": "boolean",
+    "title": "Hash-Prüfung aktiviert",
+    "text": "Aktiviert die Hash-Verifizierung. Deaktiviere diese Option nur, wenn du dir über die damit verbundenen Auswirkungen im Klaren bist"
+   },
+   {
+    "path": "storageTemplate.template",
+    "kind": "string",
+    "title": "Vorlage"
+   }
+  ]
+ },
+ {
+  "title": "Papierkorb",
+  "fields": [
+   {
+    "path": "trash.enabled",
+    "kind": "boolean",
+    "title": "Papierkorbfunktionen aktivieren"
+   },
+   {
+    "path": "trash.days",
+    "kind": "integer",
+    "title": "Anzahl der Tage",
+    "text": "Anzahl der Tage, welche die Objekte im Papierkorb verbleiben, bevor sie endgültig entfernt werden",
+    "min": 0
+   }
+  ]
+ },
+ {
+  "title": "Hochladen",
+  "fields": [
+   {
+    "path": "upload.maxSize",
+    "kind": "integer",
+    "title": "Größte Datei beim Hochladen (Bytes)",
+    "null": true,
+    "min": 1
+   },
+   {
+    "path": "upload.minSize",
+    "kind": "integer",
+    "title": "Ab dieser Größe in Teilen hochladen (Bytes)",
+    "min": 1
+   },
+   {
+    "path": "upload.maxAppendSize",
+    "kind": "integer",
+    "title": "Größter Teil pro Anfrage (Bytes)",
+    "null": true,
+    "min": 1
+   },
+   {
+    "path": "upload.minAppendSize",
+    "kind": "integer",
+    "title": "Kleinster Teil pro Anfrage (Bytes)",
+    "null": true,
+    "min": 0
+   },
+   {
+    "path": "upload.maxAge",
+    "kind": "integer",
+    "title": "Unfertige Uploads aufheben (Sekunden)",
+    "min": 1
+   }
+  ]
+ },
+ {
+  "title": "Benutzer",
+  "fields": [
+   {
+    "path": "user.deleteDelay",
+    "kind": "integer",
+    "title": "Verzögerung für das Löschen von Benutzern",
+    "text": "Gibt die Anzahl der Tage bis zur endgültigen Löschung eines Kontos und seiner Dateien an. Der Benutzerlöschauftrag wird täglich um Mitternacht ausgeführt, um zu überprüfen, ob Nutzer zur Löschung bereit sind. Änderungen an dieser Einstellung werden erst bei der nächsten Ausführung berücksichtigt.",
+    "min": 1
+   }
+  ]
+ },
+ {
+  "title": "Server",
+  "fields": [
+   {
+    "path": "server.externalDomain",
+    "kind": "string",
+    "title": "Externe Domain",
+    "text": "Für externe Links verwendete Domäne"
+   },
+   {
+    "path": "server.loginPageMessage",
+    "kind": "string",
+    "title": "Willkommensnachricht",
+    "text": "Eine Mitteilung, welche auf der Anmeldeseite angezeigt wird."
+   },
+   {
+    "path": "server.publicUsers",
+    "kind": "boolean",
+    "title": "Öffentliche Benutzer",
+    "text": "Beim Hinzufügen eines Benutzers zu freigegebenen Alben werden alle Benutzer (Name und E-Mail) aufgelistet. Wenn diese Option deaktiviert ist, steht die Benutzerliste nur Administratoren zur Verfügung."
+   }
+  ]
+ },
+ {
+  "title": "Aussehen der Web-App",
+  "fields": [
+   {
+    "path": "theme.customCss",
+    "kind": "string",
+    "title": "Benutzerdefiniertes CSS",
+    "text": "Mit Cascading Style Sheets (CSS) kann das Design von Immich angepasst werden."
+   }
+  ]
+ },
+ {
+  "title": "Anmeldung mit Passwort",
+  "fields": [
+   {
+    "path": "passwordLogin.enabled",
+    "kind": "boolean",
+    "title": "Mit E-Mail und Passwort anmelden"
+   }
+  ]
+ },
+ {
+  "title": "Anmeldung mit OAuth",
+  "fields": [
+   {
+    "path": "oauth.autoLaunch",
+    "kind": "boolean",
+    "title": "Auto-Start",
+    "text": "Automatischer Start des OAuth-Anmeldevorgangs beim Aufrufen der Anmeldeseite"
+   },
+   {
+    "path": "oauth.autoRegister",
+    "kind": "boolean",
+    "title": "Automatische Registrierung",
+    "text": "Automatische Registrierung neuer Benutzer nach der OAuth-Anmeldung"
+   },
+   {
+    "path": "oauth.buttonText",
+    "kind": "string",
+    "title": "Button-Text"
+   },
+   {
+    "path": "oauth.clientId",
+    "kind": "string",
+    "title": "Client-ID"
+   },
+   {
+    "path": "oauth.clientSecret",
+    "kind": "string",
+    "title": "Client-Geheimnis",
+    "secret": true
+   },
+   {
+    "path": "oauth.tokenEndpointAuthMethod",
+    "kind": "string",
+    "title": "Anmeldeart am Token-Endpunkt",
+    "options": [
+     [
+      "client_secret_post",
+      "client_secret_post"
+     ],
+     [
+      "client_secret_basic",
+      "client_secret_basic"
+     ]
+    ]
+   },
+   {
+    "path": "oauth.timeout",
+    "kind": "integer",
+    "title": "Zeitüberschreitung bei Anfrage",
+    "text": "Zeitüberschreitung für Anfragen in Millisekunden",
+    "min": 1
+   },
+   {
+    "path": "oauth.allowInsecureRequests",
+    "kind": "boolean",
+    "title": "Unsichere Anfragen erlauben",
+    "text": "WARNUNG: Dies deaktiviert die TLS-Zertifikatsvalidierung für OAuth-Anfragen und kann dich MITM-Angriffen aussetzen."
+   },
+   {
+    "path": "oauth.defaultStorageQuota",
+    "kind": "integer",
+    "title": "Standard-Speicherplatzkontingent (GiB)",
+    "text": "Kontingent in GiB, das verwendet werden soll, wenn keines übermittelt wird.",
+    "null": true,
+    "min": 0
+   },
+   {
+    "path": "oauth.enabled",
+    "kind": "boolean",
+    "title": "Anmeldung mit OAuth"
+   },
+   {
+    "path": "oauth.issuerUrl",
+    "kind": "string",
+    "title": "Aussteller-URL"
+   },
+   {
+    "path": "oauth.accountManagementUrl",
+    "kind": "string",
+    "title": "Account Verwaltung URL",
+    "text": "Ort beim externen Identitätsanbieter, an dem ein Benutzer seine Einstellungen oder sein Profil verwalten kann."
+   },
+   {
+    "path": "oauth.scope",
+    "kind": "string",
+    "title": "Umfang (Scope)"
+   },
+   {
+    "path": "oauth.prompt",
+    "kind": "string",
+    "title": "Prompt-Angabe",
+    "text": "z. B. select_account, login, consent"
+   },
+   {
+    "path": "oauth.endSessionEndpoint",
+    "kind": "string",
+    "title": "Adresse zum Abmelden"
+   },
+   {
+    "path": "oauth.signingAlgorithm",
+    "kind": "string",
+    "title": "Signatur-Verfahren"
+   },
+   {
+    "path": "oauth.profileSigningAlgorithm",
+    "kind": "string",
+    "title": "Signatur-Verfahren für das Profil"
+   },
+   {
+    "path": "oauth.storageLabelClaim",
+    "kind": "string",
+    "title": "Speicherpfadbezeichnung",
+    "text": "Die Speicherpfadbezeichnung des Benutzers automatisch auf den Wert dieser Eingabe setzen."
+   },
+   {
+    "path": "oauth.storageQuotaClaim",
+    "kind": "string",
+    "title": "Speicherkontingentangabe",
+    "text": "Setze das Speicherkontingent des Benutzers automatisch auf den angegebenen Wert."
+   },
+   {
+    "path": "oauth.roleClaim",
+    "kind": "string",
+    "title": "Rollen-Claim",
+    "text": "Gewähre automatisch Admin-Zugriff basierend auf dem Vorhandensein dieses Claims. Der Claim kann entweder 'user' oder 'admin' sein."
+   },
+   {
+    "path": "oauth.mobileOverrideEnabled",
+    "kind": "boolean",
+    "title": "Mobile Umleitungs-URI überschreiben",
+    "text": "Einschalten, wenn der OAuth-Anbieter keine mobile URI wie ''{callback}'' erlaubt"
+   },
+   {
+    "path": "oauth.mobileRedirectUri",
+    "kind": "string",
+    "title": "Mobile Umleitungs-URI"
+   }
+  ]
+ },
+ {
+  "title": "Passkeys",
+  "fields": [
+   {
+    "path": "passkey.enabled",
+    "kind": "boolean",
+    "title": "Mit einem Passkey anmelden"
+   },
+   {
+    "path": "passkey.domain",
+    "kind": "string",
+    "title": "Passkex Domäne",
+    "text": "Für Passkeys verwendete Domäne(Relying Party). Lassen Sie dieses Feld leer, damit der Wert aus dem Original-Header abgeleitet wird. Eine Änderung dieses Werts führt dazu, dass vorhandene Passkeys nicht mehr funktionieren.",
+    "null": true
+   },
+   {
+    "path": "passkey.additionalDomains",
+    "kind": "array",
+    "title": "Weitere Domains für Passkeys",
+    "text": "Eine Domain pro Zeile"
+   }
+  ]
+ },
+ {
+  "title": "Benachrichtigungen",
+  "fields": [
+   {
+    "path": "notifications.smtp.enabled",
+    "kind": "boolean",
+    "title": "E-Mail-Benachrichtigungen aktivieren"
+   },
+   {
+    "path": "notifications.smtp.from",
+    "kind": "string",
+    "title": "Absenderadresse",
+    "text": "E-Mail-Adresse des Senders, zum Beispiel: \"Immich Photo Server \". Stelle sicher, dass du eine Adresse nutzt, die du berechtigt bist zu nutzen."
+   },
+   {
+    "path": "notifications.smtp.replyTo",
+    "kind": "string",
+    "title": "Antwortadresse"
+   },
+   {
+    "path": "notifications.smtp.transport.ignoreCert",
+    "kind": "boolean",
+    "title": "Ignoriere Zertifikats-Fehler",
+    "text": "TLS-Zertifikatsvalidierungsfehler ignorieren (nicht empfohlen)"
+   },
+   {
+    "path": "notifications.smtp.transport.host",
+    "kind": "string",
+    "title": "Host",
+    "text": "Host des E-Mail-Servers (z.B. smtp.immich.app)"
+   },
+   {
+    "path": "notifications.smtp.transport.port",
+    "kind": "integer",
+    "title": "Port",
+    "text": "Port des E-Mail-Servers (z.B. 25, 465, oder 587)",
+    "min": 0,
+    "max": 65535
+   },
+   {
+    "path": "notifications.smtp.transport.secure",
+    "kind": "boolean",
+    "title": "SMTPS",
+    "text": "Benutze SMTPS (SMTP über TLS)"
+   },
+   {
+    "path": "notifications.smtp.transport.username",
+    "kind": "string",
+    "title": "Nutzername",
+    "text": "Benutzername, der bei der Anmeldung am E-Mail-Server verwendet wird"
+   },
+   {
+    "path": "notifications.smtp.transport.password",
+    "kind": "string",
+    "title": "Passwort",
+    "text": "Passwort für die Anmeldung am E-Mail-Server",
+    "secret": true
+   },
+   {
+    "path": "notifications.apprise.enabled",
+    "kind": "boolean",
+    "title": "Apprise Benachrichtigungen aktivieren"
+   },
+   {
+    "path": "notifications.apprise.url",
+    "kind": "string",
+    "title": "URL",
+    "text": "Adresse des Apprise API-Servers, z.B. http://apprise:8000 oder https://example.com/apprise"
+   },
+   {
+    "path": "notifications.apprise.configId",
+    "kind": "string",
+    "title": "Config ID",
+    "text": "Optional. Die Apprise-Konfiguration, zu der der Benutzername und das Passwort gehören. Für eine Administrator-Anmeldung nicht erforderlich."
+   },
+   {
+    "path": "notifications.apprise.username",
+    "kind": "string",
+    "title": "Nutzername",
+    "text": "Optional. Nutzername des Apprise API-Servers"
+   },
+   {
+    "path": "notifications.apprise.password",
+    "kind": "string",
+    "title": "Passwort",
+    "text": "Optional. Passwort für den Apprise-API-Server. Es kann ohne Benutzernamen verwendet werden.",
+    "secret": true
+   },
+   {
+    "path": "notifications.apprise.timeout",
+    "kind": "integer",
+    "title": "Zeitüberschreitung",
+    "text": "Wartezeit auf den Apprise API-Server in Sekunden, bevor abgebrochen wird",
+    "min": 1,
+    "max": 300
+   }
+  ]
+ },
+ {
+  "title": "E-Mail-Vorlagen",
+  "fields": [
+   {
+    "path": "templates.email.welcomeTemplate",
+    "kind": "string",
+    "title": "Vorlage: Willkommen"
+   },
+   {
+    "path": "templates.email.albumInviteTemplate",
+    "kind": "string",
+    "title": "Vorlage: Einladung zum Album"
+   },
+   {
+    "path": "templates.email.albumUpdateTemplate",
+    "kind": "string",
+    "title": "Vorlage: Neues im Album"
+   }
+  ]
+ },
+ {
+  "title": "Datenbank-Sicherung",
+  "fields": [
+   {
+    "path": "backup.database.enabled",
+    "kind": "boolean",
+    "title": "Datenbank regelmäßig sichern"
+   },
+   {
+    "path": "backup.database.cronExpression",
+    "kind": "string",
+    "title": "Vorlagen für Cron-Zeitangabe"
+   },
+   {
+    "path": "backup.database.keepLastAmount",
+    "kind": "integer",
+    "title": "Anzahl der zu speichernden vorherigen Sicherungen",
+    "min": 1
+   }
+  ]
+ },
+ {
+  "title": "Dateien prüfen",
+  "fields": [
+   {
+    "path": "integrityChecks.missingFiles.enabled",
+    "kind": "boolean",
+    "title": "Aktiviere den Test für fehlende Dateien"
+   },
+   {
+    "path": "integrityChecks.missingFiles.cronExpression",
+    "kind": "string",
+    "title": "Cron-Ausdruck"
+   },
+   {
+    "path": "integrityChecks.untrackedFiles.enabled",
+    "kind": "boolean",
+    "title": "Aktiviere den Test für ungetrackte Dateien"
+   },
+   {
+    "path": "integrityChecks.untrackedFiles.cronExpression",
+    "kind": "string",
+    "title": "Cron-Ausdruck"
+   },
+   {
+    "path": "integrityChecks.checksumFiles.enabled",
+    "kind": "boolean",
+    "title": "Aktiviere den Prüfsummen Test"
+   },
+   {
+    "path": "integrityChecks.checksumFiles.cronExpression",
+    "kind": "string",
+    "title": "Cron-Ausdruck"
+   },
+   {
+    "path": "integrityChecks.checksumFiles.timeLimit",
+    "kind": "integer",
+    "title": "Zeitlimit",
+    "text": "Setze die maximale Dauer, für die der Prüfsummen Test jedes Intervall ausgeführt werden soll. (ms)",
+    "min": 0
+   },
+   {
+    "path": "integrityChecks.checksumFiles.percentageLimit",
+    "kind": "number",
+    "title": "Prozentuales Limit",
+    "text": "Setze die maximale Prozentzahl zwischen 0.01 und 1, um zu bestimmen wie viel der Prüfsummen Test jedes Intervall prüfen soll.",
+    "min": 0,
+    "max": 1
+   }
+  ]
+ },
+ {
+  "title": "Nächtliche Aufgaben",
+  "fields": [
+   {
+    "path": "nightlyTasks.startTime",
+    "kind": "string",
+    "title": "Startzeit",
+    "text": "Die Zeit, zu welcher der Server mit der Ausführung der nächtlichen Aufgaben beginnt"
+   },
+   {
+    "path": "nightlyTasks.databaseCleanup",
+    "kind": "boolean",
+    "title": "Datenbankbereinigungs-Aufgaben",
+    "text": "Alte, abgelaufene Daten aus der Datenbank bereinigen"
+   },
+   {
+    "path": "nightlyTasks.missingThumbnails",
+    "kind": "boolean",
+    "title": "Fehlende Miniaturansichten generieren",
+    "text": "Dateien ohne Miniaturansicht in die Warteschlange zur Miniaturansicht-Generierung hinzufügen"
+   },
+   {
+    "path": "nightlyTasks.clusterNewFaces",
+    "kind": "boolean",
+    "title": "Neue Gesichter gruppieren",
+    "text": "Gesichtsidentifizierung auf neu erfassten Gesichtern ausführen"
+   },
+   {
+    "path": "nightlyTasks.generateMemories",
+    "kind": "boolean",
+    "title": "Erinnerungen generieren",
+    "text": "Neue Erinnerungen aus Dateien erstellen"
+   },
+   {
+    "path": "nightlyTasks.syncQuotaUsage",
+    "kind": "boolean",
+    "title": "Kontingentnutzung synchronisieren",
+    "text": "Benutzerspeicherkontingent basierend auf der aktuellen Nutzung aktualisieren"
+   },
+   {
+    "path": "nightlyTasks.removeStaleUploads",
+    "kind": "boolean",
+    "title": "Unfertige Uploads entfernen"
+   }
+  ]
+ },
+ {
+  "title": "Gleichzeitige Aufgaben",
+  "fields": [
+   {
+    "path": "job.thumbnailGeneration.concurrency",
+    "kind": "integer",
+    "title": "Vorschaubilder",
+    "min": 1
+   },
+   {
+    "path": "job.metadataExtraction.concurrency",
+    "kind": "integer",
+    "title": "Metadaten",
+    "min": 1
+   },
+   {
+    "path": "job.videoConversion.concurrency",
+    "kind": "integer",
+    "title": "Videos umwandeln",
+    "min": 1
+   },
+   {
+    "path": "job.faceDetection.concurrency",
+    "kind": "integer",
+    "title": "Gesichter finden",
+    "min": 1
+   },
+   {
+    "path": "job.smartSearch.concurrency",
+    "kind": "integer",
+    "title": "Intelligente Suche",
+    "min": 1
+   },
+   {
+    "path": "job.backgroundTask.concurrency",
+    "kind": "integer",
+    "title": "Hintergrundaufgaben",
+    "min": 1
+   },
+   {
+    "path": "job.migration.concurrency",
+    "kind": "integer",
+    "title": "Migration",
+    "min": 1
+   },
+   {
+    "path": "job.search.concurrency",
+    "kind": "integer",
+    "title": "Suche",
+    "min": 1
+   },
+   {
+    "path": "job.sidecar.concurrency",
+    "kind": "integer",
+    "title": "Begleitdateien",
+    "min": 1
+   },
+   {
+    "path": "job.library.concurrency",
+    "kind": "integer",
+    "title": "Externe Bibliotheken",
+    "min": 1
+   },
+   {
+    "path": "job.notifications.concurrency",
+    "kind": "integer",
+    "title": "Benachrichtigungen",
+    "min": 1
+   },
+   {
+    "path": "job.ocr.concurrency",
+    "kind": "integer",
+    "title": "Texterkennung",
+    "min": 1
+   },
+   {
+    "path": "job.workflow.concurrency",
+    "kind": "integer",
+    "title": "Workflows",
+    "min": 1
+   },
+   {
+    "path": "job.editor.concurrency",
+    "kind": "integer",
+    "title": "Bearbeitung",
+    "min": 1
+   },
+   {
+    "path": "job.integrityCheck.concurrency",
+    "kind": "integer",
+    "title": "Dateien prüfen",
+    "min": 1
+   }
+  ]
+ },
+ {
+  "title": "Protokoll",
+  "fields": [
+   {
+    "path": "logging.enabled",
+    "kind": "boolean",
+    "title": "Aktiviere Logging"
+   },
+   {
+    "path": "logging.level",
+    "kind": "string",
+    "title": "Level",
+    "text": "Wenn aktiviert, welches Log-Level genutzt wird.",
+    "options": [
+     [
+      "verbose",
+      "Verbose"
+     ],
+     [
+      "debug",
+      "Debug"
+     ],
+     [
+      "log",
+      "Log"
+     ],
+     [
+      "warn",
+      "Warn"
+     ],
+     [
+      "error",
+      "Error"
+     ],
+     [
+      "fatal",
+      "Fatal"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Auf neue Versionen prüfen",
+  "fields": [
+   {
+    "path": "newVersionCheck.enabled",
+    "kind": "boolean",
+    "title": "Versionsprüfung aktivieren",
+    "text": "Die Funktion zur Versionsprüfung basiert auf regelmäßiger Kommunikation mit {server}"
+   },
+   {
+    "path": "newVersionCheck.channel",
+    "kind": "string",
+    "title": "Release Kanal",
+    "text": "Wähle den Release-Kanal aus, für den du Versionsankündigungen erhalten möchtest",
+    "options": [
+     [
+      "stable",
+      "Stabil"
+     ],
+     [
+      "releaseCandidate",
+      "Release Candidate"
+     ]
+    ]
+   }
+  ]
+ }
+]
